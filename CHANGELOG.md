@@ -4,7 +4,19 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-09-10)
+## Unreleased (2026-11-28)
+
+<section class="issues">
+
+### Closed Issues
+
+This release closes the following issue:
+
+[#16784](https://github.com/stdlib-js/stdlib/issues/16784)
+
+</section>
+
+<!-- /.issues -->
 
 <section class="commits">
 
@@ -12,6 +24,7 @@
 
 <details>
 
+-   [`041090e`](https://github.com/stdlib-js/stdlib/commit/041090ea881690bd76e595632547869c1d531d0c) - **chore:** fix JavaScript lint errors in `string/uppercase` [(#16788)](https://github.com/stdlib-js/stdlib/pull/16788) _(by Kartik)_
 -   [`aa8d436`](https://github.com/stdlib-js/stdlib/commit/aa8d436e7f5bcab413e101bc9954e9e15d162d5d) - **bench:** refactor to use string interpolation in `@stdlib/string` [(#11456)](https:-/github.com/stdlib-js/stdlib/pull/11456) _(by Uday Kakade, Karan Anand)_
 
 </details>
@@ -24,9 +37,10 @@
 
 ### Contributors
 
-A total of 2 people contributed to this release. Thank you to the following contributors:
+A total of 3 people contributed to this release. Thank you to the following contributors:
 
 -   Karan Anand
+-   Kartik
 -   Uday Kakade
 
 </section>
